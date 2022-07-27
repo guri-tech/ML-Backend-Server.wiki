@@ -44,5 +44,4 @@ branch-이슈번호
 1. PR이 주요 branch로 merge되기 위한 조건
     * 최소 2명의 review의 승인
     * 승인 시, 'LGTM' 작성
-
-1.이슈 작성한 사람이 PullRequest 완료 이후 merge
+1. 이슈 작성한 사람이 PullRequest 완료 이후 merge
