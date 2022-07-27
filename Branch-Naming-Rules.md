@@ -3,7 +3,7 @@ Welcome to the ML-Backend-Server wiki!
 ## branch 전략
 * github flow를 따른다.
 
-[branch 종류] 내용 기준 / 제목
+branch-이슈번호
 
 ### branch 종류
 
@@ -44,3 +44,4 @@ Welcome to the ML-Backend-Server wiki!
 1. PR이 주요 branch로 merge되기 위한 조건
     * 최소 2명의 review의 승인
     * 승인 시, 'LGTM' 작성
+1.이슈 작성한 사람이 PullRequest 완료 이후 merge
