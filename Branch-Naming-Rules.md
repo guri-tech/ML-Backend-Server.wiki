@@ -1,5 +1,3 @@
-Welcome to the ML-Backend-Server wiki!
-
 ## branch 전략
 * github flow를 따른다.
 
