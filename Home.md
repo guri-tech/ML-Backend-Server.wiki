@@ -3,7 +3,7 @@
 ## branch 전략
 
 - github flow를 따른다.
-- branch(모두 다 소문자)-이슈번호
+- 브랜치명 : branch(모두 다 소문자)-이슈번호
 
 ## branch 종류
 
